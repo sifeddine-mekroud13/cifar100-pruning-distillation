@@ -1,0 +1,37 @@
+{
+ "round0": {
+  "epoch": 0,
+  "target": 0.4507197283469411,
+  "achieved": 0.4507197353049819,
+  "total_sparsity": 0.4503578626924275,
+  "val_top1_after_prune": 79.62
+ },
+ "round1": {
+  "epoch": 8,
+  "target": 0.6982911831727417,
+  "achieved": 0.6982911964280888,
+  "total_sparsity": 0.6977305543266193,
+  "val_top1_after_prune": 66.16
+ },
+ "round2": {
+  "epoch": 16,
+  "target": 0.8342772991330005,
+  "achieved": 0.8342773141293804,
+  "total_sparsity": 0.8336074918704226,
+  "val_top1_after_prune": 69.18
+ },
+ "round3": {
+  "epoch": 24,
+  "target": 0.908971789848696,
+  "achieved": 0.9089718123380192,
+  "total_sparsity": 0.908242019567249,
+  "val_top1_after_prune": 60.72
+ },
+ "round4": {
+  "epoch": 32,
+  "target": 0.95,
+  "achieved": 0.9500000187695015,
+  "total_sparsity": 0.9492372853860028,
+  "val_top1_after_prune": 43.84
+ }
+}

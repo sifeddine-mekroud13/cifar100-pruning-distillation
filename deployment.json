@@ -1,0 +1,58 @@
+{
+  "teacher_val_mean": 79.62666666666667,
+  "teacher_MMACs": 1159.449,
+  "teacher_size_MiB": 81.495,
+  "rule_A": "highest validation top-1 (seed mean) among configurations with dense MACs <= 1/2 teacher and serialized state-dict size <= 1/2 teacher",
+  "choice_A": "kd_T8_a0.75",
+  "choice_A_val": {
+    "mean": 76.64666666666666,
+    "sd": 0.39715656022950224
+  },
+  "nearest_alternatives_A": {
+    "hy_st50_kd": {
+      "val": 79.81333333333333,
+      "MACs_frac": 0.5034977821361698,
+      "size_frac": 0.5061414810724584
+    },
+    "st_0.5": {
+      "val": 78.12,
+      "MACs_frac": 0.5034977821361698,
+      "size_frac": 0.5061414810724584
+    }
+  },
+  "rule_B": "lowest batch-128 latency among configurations with validation top-1 (seed mean) >= teacher - 2.0; configurations with identical architecture (same dense MACs) have the same latency within measurement noise, tie broken by validation top-1. Batch-1 latency not used: identical dense architectures differ by up to ~10% at B=1 on the shared GPU (noise).",
+  "choice_B": "hy_st50_kd",
+  "choice_B_val": {
+    "mean": 79.81333333333333,
+    "sd": 0.23437861108329167,
+    "lat_b128_ms": 9.561333333333332
+  },
+  "b1_ranking_for_reference": [
+    "us_os_0.9",
+    "us_os_0.7",
+    "teacher",
+    "hy_us70_kd",
+    "hy_st50_kd"
+  ],
+  "order_note": "Chosen on validation on 2026-12-08 after the frozen-selection test evaluation; both chosen configurations were already in that frozen selection, so no additional test evaluation was run.",
+  "test_A": {
+    "mean": 75.86,
+    "sd": 0.18330302779823435,
+    "n": 3,
+    "runs": [
+      "kd_T8_a0.75_s11",
+      "kd_T8_a0.75_s22",
+      "kd_T8_a0.75_s33"
+    ]
+  },
+  "test_B": {
+    "mean": 78.72333333333334,
+    "sd": 0.21079215671683707,
+    "n": 3,
+    "runs": [
+      "hy_st50_kd_s11",
+      "hy_st50_kd_s22",
+      "hy_st50_kd_s33"
+    ]
+  }
+}

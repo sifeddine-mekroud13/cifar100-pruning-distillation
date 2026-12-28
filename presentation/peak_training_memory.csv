@@ -1,0 +1,8 @@
+config,peak_train_alloc_MiB,status
+teacher dense CE,3829.2265625,ok
+student dense CE,1639.82568359375,ok
+"student KD (T8, a0.75)",3653.57958984375,ok
+teacher unstructured 70 % recovery,4136.83056640625,ok
+teacher structured 50 % recovery,2788.44775390625,ok
+hybrid US70 + KD,4053.48828125,ok
+hybrid ST50 + KD,3955.2451171875,ok

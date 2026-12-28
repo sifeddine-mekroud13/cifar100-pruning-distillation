@@ -1,0 +1,26 @@
+{
+ "structured_check": {
+  "max_abs_err": 0.0,
+  "params_before": 21328292,
+  "params_after": 10781412
+ },
+ "mid_channels": [
+  32,
+  32,
+  32,
+  64,
+  64,
+  64,
+  64,
+  128,
+  128,
+  128,
+  128,
+  128,
+  128,
+  256,
+  256,
+  256
+ ],
+ "teacher_val_top1": 79.54
+}

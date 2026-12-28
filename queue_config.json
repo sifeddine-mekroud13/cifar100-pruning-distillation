@@ -1,0 +1,28 @@
+{
+  "capacity": 1.0,
+  "cost": {
+    "teacher": 1.0,
+    "student": 0.34,
+    "kd": 0.5
+  },
+  "min_free_mib": 3000,
+  "kd_sweep_epochs": 100,
+  "kd_T": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "kd_alpha": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "seeds_extra": [
+    22,
+    33
+  ],
+  "seed_set": "full",
+  "pause": false,
+  "poll_s": 60
+}

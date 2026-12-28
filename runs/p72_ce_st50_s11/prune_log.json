@@ -1,0 +1,17 @@
+{
+ "structured_check": {
+  "max_abs_err": 0.0,
+  "params_before": 2820740,
+  "params_after": 1446596
+ },
+ "mid_channels": [
+  16,
+  16,
+  32,
+  32,
+  64,
+  64,
+  128,
+  128
+ ]
+}

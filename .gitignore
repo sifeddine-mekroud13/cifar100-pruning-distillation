@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+data/
+*.pt
+*.log
+logs/
+queue_state.json

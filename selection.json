@@ -1,0 +1,35 @@
+{
+  "rule": "argmax over the KD sweep of best validation top-1 (max val_top1 over epoch rows of metrics.csv, = val acc of best.pt); validation split only, no test data",
+  "runs": [
+    "kd_T1_a0.25_e100_s11",
+    "kd_T1_a0.5_e100_s11",
+    "kd_T1_a0.75_e100_s11",
+    "kd_T2_a0.25_e100_s11",
+    "kd_T2_a0.5_e100_s11",
+    "kd_T2_a0.75_e100_s11",
+    "kd_T4_a0.25_e100_s11",
+    "kd_T4_a0.5_e100_s11",
+    "kd_T4_a0.75_e100_s11",
+    "kd_T8_a0.25_e100_s11",
+    "kd_T8_a0.5_e100_s11",
+    "kd_T8_a0.75_e100_s11"
+  ],
+  "table": {
+    "kd_T1_a0.25_e100_s11": 74.08,
+    "kd_T1_a0.5_e100_s11": 73.64,
+    "kd_T1_a0.75_e100_s11": 73.88,
+    "kd_T2_a0.25_e100_s11": 74.74,
+    "kd_T2_a0.5_e100_s11": 75.68,
+    "kd_T2_a0.75_e100_s11": 76.14,
+    "kd_T4_a0.25_e100_s11": 75.18,
+    "kd_T4_a0.5_e100_s11": 75.7,
+    "kd_T4_a0.75_e100_s11": 75.1,
+    "kd_T8_a0.25_e100_s11": 75.52,
+    "kd_T8_a0.5_e100_s11": 76.1,
+    "kd_T8_a0.75_e100_s11": 76.34
+  },
+  "best_run": "kd_T8_a0.75_e100_s11",
+  "T": 8,
+  "alpha": 0.75,
+  "time": "2026-12-07 21:51:51"
+}

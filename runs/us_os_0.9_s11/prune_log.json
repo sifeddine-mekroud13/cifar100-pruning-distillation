@@ -1,0 +1,9 @@
+{
+ "round0": {
+  "epoch": 0,
+  "target": 0.9,
+  "achieved": 0.8999999906152493,
+  "total_sparsity": 0.8992774011158512,
+  "val_top1_after_prune": 19.88
+ }
+}
